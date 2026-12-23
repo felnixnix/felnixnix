@@ -1,6 +1,6 @@
 ## Felipe de Araújo
 
-Software Developer & Data Engineer focado em construir sistemas de ponta a ponta.
+**Software Developer** — focado em construir sistemas de ponta a ponta.
 
 ---
 
